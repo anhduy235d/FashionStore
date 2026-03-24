@@ -1,0 +1,146 @@
+/* =========================================
+   AUTH INTRO SECTION – Cột trái giới thiệu
+   Pastel + icon + model + fade-in
+========================================= */
+
+.auth-intro-box {
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    #ffe6f2 0%,
+    #ffffff 55%,
+    #ffd7ec 100%
+  );
+  border-radius: 16px;
+  padding: 26px 22px;
+  min-height: 100%;
+  border: 1px solid #f9d4e8;
+  box-shadow: 0 6px 18px rgba(236, 72, 153, 0.12);
+
+  animation: authFadeInUp 0.7s ease-out;
+}
+
+/* Vầng sáng mềm ở góc */
+.auth-intro-box::before {
+  content: "";
+  position: absolute;
+  width: 160px;
+  height: 160px;
+  top: -40px;
+  right: -40px;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.9) 0%,
+    rgba(255, 183, 218, 0.4) 60%,
+    rgba(255, 183, 218, 0) 100%
+  );
+  border-radius: 50%;
+  filter: blur(2px);
+}
+
+/* ICON tròn đầu box */
+.auth-intro-icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.auth-intro-icon-circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: rgba(190, 24, 93, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-intro-icon-circle i {
+  font-size: 1.1rem;
+  color: #be185d;
+}
+
+.auth-intro-chip-text {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+/* tiêu đề trong intro */
+.auth-intro-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #be185d;
+  margin-bottom: 8px;
+}
+
+/* đoạn mô tả */
+.auth-intro-text {
+  font-size: 0.95rem;
+  color: #4b5563;
+  margin-bottom: 14px;
+  line-height: 1.55;
+}
+
+/* danh sách bullet */
+.auth-intro-list {
+  font-size: 0.9rem;
+  color: #6b7280;
+  padding-left: 18px;
+  margin-bottom: 0;
+}
+
+.auth-intro-list li {
+  margin-bottom: 6px;
+}
+
+/* HÌNH MODEL Ở GÓC */
+.auth-intro-model {
+  position: absolute;
+  bottom: -10px;
+  right: -5px;
+  width: 120px;
+  height: 160px;
+  background-image: url("../../../public/images/auth-model.jpg");
+  background-size: cover;
+  background-position: center bottom;
+  filter: drop-shadow(0 8px 18px rgba(148, 27, 96, 0.28));
+  opacity: 0.96;
+  pointer-events: none;
+}
+
+/* để text không bị che */
+.auth-intro-box-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* ANIMATION fade-in + nhẹ nhàng đi lên */
+@keyframes authFadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  .auth-intro-box {
+    margin-bottom: 20px;
+  }
+
+  .auth-intro-model {
+    opacity: 0.7;
+    width: 90px;
+    height: 130px;
+  }
+}

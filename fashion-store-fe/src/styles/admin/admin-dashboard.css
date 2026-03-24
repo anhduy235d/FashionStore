@@ -1,0 +1,95 @@
+/* src/styles/admin/admin-dashboard.css */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.dashboard-card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.dashboard-card span {/* src/styles/admin/admin-dashboard.css */
+
+/* GRID SUMMARY */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+/* CARD SUMMARY */
+.dashboard-card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.dashboard-card span {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.dashboard-card h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--text);
+}
+
+/* FILTER BAR */
+.dashboard-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0;
+  align-items: center;
+}
+
+.dashboard-filter input[type="date"] {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--accent-border);
+  border-radius: 999px;
+  padding: 8px 12px;
+  color: var(--text);
+  box-shadow: var(--shadow2);
+  outline: none;
+}
+
+.dashboard-filter input[type="date"]:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(255, 79, 139, 0.18);
+}
+
+/* BUTTON: nếu bạn dùng btn-main của FE thì OK,
+   còn nếu chưa có, bạn có thể dùng btn-primary */
+.dashboard-filter .btn {
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-weight: 800;
+}
+
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+.dashboard-card h3 {
+  margin-top: 6px;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.dashboard-filter {
+  display: flex;
+  gap: 10px;
+  margin: 16px 0;
+}

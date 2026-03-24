@@ -1,0 +1,342 @@
+:root {
+  --pink-main: #ec4899;
+  --pink-soft: #ffe4ef;
+  --pink-glass: rgba(255, 240, 247, 0.65);
+
+  --gradient-main: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  --gradient-pink: linear-gradient(135deg, #f9a8d4, #f472b6);
+  --gradient-soft: linear-gradient(180deg, #fff, #fff1f7);
+
+  --text-dark: #2b2b2b;
+  --text-muted: #666;
+}
+
+/* ===== GENERAL ===== */
+.lux-section {
+  padding: 75px 0;
+  text-align: center;
+}
+
+.lux-section h2 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin-bottom: 50px;
+  background: var(--gradient-pink);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.lux-soft-bg {
+  background: #fff7fb;
+}
+
+/* ===== HERO ===== */
+.lux-hero {
+  background: linear-gradient(120deg, #fde7f3, #e0f0ff);
+  padding: 120px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.lux-hero::after {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, #f9a8d4, transparent 70%);
+  top: -180px;
+  right: -180px;
+  opacity: 0.4;
+}
+
+.lux-hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.lux-hero-text {
+  max-width: 520px;
+}
+
+.lux-hero-text h1 {
+  font-size: 3.4rem;
+  font-weight: 900;
+  line-height: 1.15;
+  color: var(--text-dark);
+}
+
+.lux-hero-text span {
+  background: var(--gradient-pink);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.lux-hero-text p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  margin-top: 14px;
+}
+
+.lux-hero-img img {
+  width: 100%;
+  max-width: 440px;
+  border-radius: 28px;
+  box-shadow: 0 22px 45px rgba(236, 72, 153, 0.35);
+}
+
+/* ===== BUTTON ===== */
+.lux-btn-main {
+  background: var(--gradient-pink);
+  color: white;
+  padding: 14px 36px;
+  border-radius: 999px;
+  font-weight: 700;
+  border: none;
+  box-shadow: 0 14px 28px rgba(236, 72, 153, 0.4);
+  transition: all 0.35s ease;
+   text-decoration: none;  
+  display: inline-flex;  
+  align-items: center;
+  justify-content: center;
+  margin-right: 16px;
+
+}
+
+.lux-btn-main:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 20px 40px rgba(236, 72, 153, 0.55);
+}
+
+.lux-btn-outline {
+  border: 2px solid var(--pink-main);
+  color: var(--pink-main);
+  padding: 14px 34px;
+  border-radius: 999px;
+  font-weight: 600;
+  background: white;
+  transition: all 0.25s ease;
+   text-decoration: none; 
+  display: inline-flex;  
+  align-items: center;
+  justify-content: center;
+}
+
+.lux-btn-outline:hover {
+  background: var(--pink-soft);
+}
+
+/* ===== CATEGORY ===== */
+.lux-category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+}
+
+.lux-category-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 26px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+  transition: all 0.4s ease;
+}
+
+.lux-category-card:hover {
+  transform: scale(1.04);
+}
+
+.lux-category-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.lux-category-card:hover img {
+  transform: scale(1.08);
+}
+
+.lux-category-card span {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: linear-gradient(180deg, transparent, rgba(236, 72, 153, 0.75));
+  color: white;
+  padding: 14px;
+  font-weight: 700;
+  font-size: 1rem;
+}
+.lux-category-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.1),
+    rgba(254, 159, 206, 0.55)
+  );
+  opacity: 0.85;
+  transition: opacity 0.4s ease;
+}
+
+.lux-category-card:hover .lux-category-overlay {
+  opacity: 1;
+}
+.lux-category-title {
+  position: absolute;
+  bottom: 18px;
+  left: 20px;
+  right: 20px;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-shadow: 0 6px 14px rgba(0, 0, 0, 0.45);
+  z-index: 2;
+  text-align: left;
+}
+
+/* ===== PRODUCT ===== */
+.lux-product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 36px;
+}
+
+.lux-product-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  border-radius: 26px;
+  overflow: hidden;
+  box-shadow: 0 16px 45px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+.lux-product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 24px 70px rgba(236, 72, 153, 0.35);
+}
+
+.lux-product-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.lux-product-info {
+  padding: 18px;
+}
+
+.lux-product-info a {
+  text-decoration: none; 
+  font-style: bold;
+  display: block;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+
+.lux-price {
+  color: var(--pink-main);
+  font-weight: 800;
+}
+.lux-product-info a:hover {
+  color: var(--pink-main);
+  transform: translateX(2px);
+}
+
+/* ===== ABOUT ===== */
+.lux-about {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  padding: 80px 10%;
+  background: white;
+  flex-wrap: wrap;
+}
+
+.lux-about img {
+  max-width: 350px;
+  border-radius: 24px;
+  box-shadow: 0 16px 40px rgba(236, 72, 153, 0.3);
+}
+
+.lux-about h3 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.lux-about p {
+  color: var(--text-muted);
+}
+
+.lux-about ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.lux-about li {
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+/* ===== BENEFITS LUXURY ===== */
+.lux-benefits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 32px;
+  margin-top: 40px;
+}
+
+.lux-benefit-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  border-radius: 26px;
+  padding: 28px 20px;
+  text-align: center;
+  box-shadow: 0 14px 40px rgba(236, 72, 153, 0.15);
+  transition: all 0.35s ease;
+  position: relative;
+}
+
+.lux-benefit-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 60px rgba(236, 72, 153, 0.35);
+}
+
+/* Icon tròn pastel */
+.lux-benefit-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: var(--gradient-pink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  color: white;
+  box-shadow: 0 10px 20px rgba(236, 72, 153, 0.4);
+}
+
+/* Title */
+.lux-benefit-card h4 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--text-dark);
+}
+
+/* Description */
+.lux-benefit-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* CENTER */
+.lux-center {
+  margin-top: 50px;
+}

@@ -1,0 +1,104 @@
+.shop-wrapper {
+  padding: 24px 0 40px;
+  background: linear-gradient(
+    135deg,
+    #fff5fa 0%,
+    #ffffff 45%,
+    #ffe9f5 100%
+  );
+}
+
+.shop-breadcrumb {
+  font-size: 0.85rem;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.shop-breadcrumb .current {
+  color: #ff4f8b;
+  font-weight: 500;
+}
+
+.shop-filter-card {
+  border-radius: 18px;
+}
+
+.filter-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.filter-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #555;
+}
+
+.filter-pill-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filter-pill {
+  font-size: 0.78rem;
+  border-radius: 999px;
+  border: 1px solid #f4c6da;
+  background: #fff;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.filter-pill.active {
+  background: #ffedf6;
+  border-color: #ff4f8b;
+  color: #c43b72;
+}
+
+.filter-category-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.filter-category-item {
+  width: 100%;
+  text-align: left;
+  font-size: 0.82rem;
+  border: none;
+  background: transparent;
+  padding: 4px 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.filter-category-item.active {
+  background: #ffedf6;
+  color: #c43b72;
+  padding-left: 6px;
+}
+
+.filter-note {
+  font-size: 0.75rem;
+  color: #777;
+  margin-top: 8px;
+}
+
+.shop-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.shop-subtitle {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* Mobile: filter nằm trên, product dưới */
+@media (max-width: 991.98px) {
+  .shop-wrapper {
+    padding-top: 16px;
+  }
+}

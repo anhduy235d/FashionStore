@@ -1,0 +1,58 @@
+/* FOOTER – PASTEL PINK + WHITE GRADIENT */
+
+.main-footer {
+  margin-top: 3rem;
+}
+
+.footer-gradient {
+  background: radial-gradient(circle at top left, #ffe4f1 0, transparent 55%),
+              radial-gradient(circle at bottom right, #fed7e2 0, transparent 55%),
+              linear-gradient(180deg, #ffffff 0%, #fff1f9 100%);
+  border-top: 1px solid rgba(244, 114, 182, 0.25);
+}
+
+/* text */
+.footer-title {
+  color: #be185d;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.footer-subtitle {
+  color: #9d174d;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.footer-text {
+  color: #4b5563;
+  font-size: 0.9rem;
+}
+
+.footer-text-muted {
+  color: #9ca3af;
+  font-size: 0.8rem;
+}
+
+/* links */
+.footer-links li {
+  margin-bottom: 0.25rem;
+}
+
+.footer-links a {
+  color: #be185d;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+  color: #ec4899;
+}
+
+/* responsive */
+@media (max-width: 767.98px) {
+  .main-footer {
+    margin-top: 2rem;
+  }
+}
